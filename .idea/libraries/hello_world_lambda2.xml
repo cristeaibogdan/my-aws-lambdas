@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="hello-world-lambda2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/terraform/hello-world-lambda/hello-world-lambda.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

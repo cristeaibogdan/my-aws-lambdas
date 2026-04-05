@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="hello-world-lambda">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lambdas-typescript/.aws-sam/build/HelloWorldFunction/hello-world-lambda.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
