@@ -37,13 +37,12 @@ export class ValidationError extends Error {
 
 export const toErrorResponse = (error: unknown): APIGatewayProxyResult => {
     if (error instanceof ValidationError) {
-        console.warn("Validation Error Response = ", error);
+        console.error("Validation Error Response = ", error);
         return {
             statusCode: error.statusCode,
             body: JSON.stringify({
                 message: error.message,
-                errors: error.validationIssues,
-                details: error.details,
+                errors: error.validationIssues
             })
         };
     } else if (error instanceof CustomError) {
